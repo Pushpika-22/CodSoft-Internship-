@@ -1,18 +1,40 @@
-Hello, everyone!
+## Project Structure
 
-Welcome to my "CodSoft" repository. During my online internship at CodSoft, I had the opportunity to work on several exciting projects, which I am pleased to share here.
+The repository contains three projects completed during the CodSoft internship:
 
-Projects Included:
-Portfolio Project: A personal portfolio website showcasing my skills, experience, and previous work. This project demonstrates my ability to create a professional and visually appealing online presence using HTML and CSS.
-Landing Page Project: A landing page designed to capture the attention of visitors and drive conversions. This project highlights my understanding of responsive design, layout, and user experience principles.
-Calculator Project: A functional calculator that performs basic arithmetic operations. This project allowed me to apply JavaScript to create interactive features and enhance user experience.
+```text
+CodSoft-Internship-
+│
+├── Portfolio/
+├── Landing-Page/
+└── Calculator/
+```
 
-Technologies Used:
-HTML: For the structure and content of the web pages.
-CSS: For styling, layout, and ensuring the projects are visually engaging and responsive.
-JavaScript: Specifically in the Calculator project, to add dynamic functionality and interactivity.
+## Project Details
 
-How to Use:
-Each project is contained in its own folder. To view a project, simply navigate to the respective folder and open the HTML file in your web browser.
-The Calculator project includes a JavaScript file to enable its interactive features.
-Thank you all!
+### Portfolio
+A personal portfolio website designed to present skills, experience, and previous work in a professional format using HTML and CSS.
+
+### Landing Page
+A landing page focused on creating an engaging layout and presenting content clearly while applying responsive design and user experience principles.
+
+### Calculator
+A basic calculator application that uses JavaScript to perform arithmetic operations and provide interactive functionality.
+
+## How to Run the Projects
+
+1. Clone or download this repository.
+2. Open the folder of the project you want to view.
+3. Open the project's HTML file in a web browser.
+4. For the Calculator project, keep the associated JavaScript file in the correct project folder so that the interactive functionality works properly.
+
+## Future Improvements
+
+- Improve the responsiveness of the projects for different screen sizes.
+- Enhance accessibility and user experience.
+- Add live demo links for the completed projects.
+- Further improve the visual design and interactive features.
+
+## Internship
+
+These projects were developed as part of my online internship at CodSoft.
